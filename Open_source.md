@@ -20,6 +20,8 @@ Reward proposed by Victor Porton: 0.8 LINUX
 # Algebraic General Topology
 https://mathematics21.org/algebraic-general-topology-and-math-synthesis/
 
+[Justification of importance of the project](https://mathematics21.org/nominate-me-for-abel-prize/)
+
 *Leader:* Victor Porton (0x36A0356d43EE4168ED24EFA1CAe3198708667ac0)
 
 Reward proposed by Victor Porton: 0.6 LINUX
