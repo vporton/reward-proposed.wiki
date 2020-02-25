@@ -53,3 +53,17 @@ https://git-scm.com
 *Leader*: Linux Torvalds
 
 Reward proposed by Victor Porton: 0.45 LINUX
+
+# Nginx
+https://nginx.com
+
+*Leader:* Igor Sysoev
+
+Reward proposed by Victor Porton: 0.06 LINUX
+
+# Apache server
+https://www.apache.org
+
+*Leader:* Robert McCool
+
+Reward proposed by Victor Porton: 0.06 LINUX
