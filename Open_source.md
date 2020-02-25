@@ -64,6 +64,8 @@ Reward proposed by Victor Porton: 0.06 LINUX
 # Apache server
 https://www.apache.org
 
+*Organization:* Apache Software Foundation
+
 *Leader:* Robert McCool
 
 Reward proposed by Victor Porton: 0.06 LINUX
