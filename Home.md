@@ -5,3 +5,4 @@ This wiki is meant to be pull-requestable by anyone with inclusive criteria of a
 Topics:
 
 * [Open source products and ideas](Open_source)
+* [Fighting global warming](Global_warming)
