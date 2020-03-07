@@ -10,6 +10,11 @@ https://ethereum.org
 
 Reward proposed by Victor Porton: 1 LINUX
 
+# Aragon
+https://aragon.org
+
+Reward proposed by Victor Porton: 0.8 LINUX
+
 # Reward Courts
 https://github.com/vporton/courts/wiki
 
