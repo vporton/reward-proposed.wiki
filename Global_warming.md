@@ -1,4 +1,4 @@
-You could mint the number of tokens equal to tons of CO2 released.
+You could mint the number of tokens equal to tons of CO2 eliminated.
 
 Here are how much carbon is released by various activity:
 
